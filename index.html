@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citrusburn™ | Ignite Your Metabolism Naturally</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #f97316, #eab308);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-bg {
+            background-image: radial-gradient(circle at top right, rgba(254, 215, 170, 0.3) 0%, transparent 40%),
+                              radial-gradient(circle at bottom left, rgba(254, 240, 138, 0.3) 0%, transparent 40%);
+        }
+
+        .btn-glow:hover {
+            box-shadow: 0 0 20px rgba(249, 115, 22, 0.4);
+        }
+
+        /* Product Bottle CSS Mockup for visual appeal without external images */
+        .bottle-mockup {
+            width: 220px;
+            height: 400px;
+            background: linear-gradient(145deg, #ffffff, #f3f4f6);
+            border-radius: 40px 40px 20px 20px;
+            position: relative;
+            box-shadow: 
+                -10px 10px 30px rgba(0,0,0,0.1),
+                inset 5px 0px 15px rgba(255,255,255,0.8),
+                inset -5px 0px 15px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border: 1px solid #e5e7eb;
+        }
+
+        .bottle-cap {
+            width: 180px;
+            height: 60px;
+            background: linear-gradient(90deg, #f97316, #ea580c, #f97316);
+            border-radius: 10px 10px 0 0;
+            margin-top: -60px;
+            position: relative;
+            box-shadow: inset 0px 5px 5px rgba(255,255,255,0.3);
+        }
+        
+        .bottle-cap::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: #c2410c;
+        }
+
+        .bottle-label {
+            width: 90%;
+            height: 280px;
+            background: #1e293b;
+            margin-top: 20px;
+            border-radius: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bottle-label::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(249, 115, 22, 0.2) 0%, transparent 60%);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        
+        .faq-answer.open {
+            max-height: 500px;
+            transition: max-height 0.5s ease-in;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Sticky Announcement Bar -->
+    <div class="bg-orange-500 text-white text-sm font-medium py-2 text-center px-4">
+        🎉 Spring Sale: Get up to <span class="font-bold">50% OFF</span> + Free Shipping on Bundle Orders!
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-2">
+                    <div class="bg-orange-500 p-2 rounded-lg text-white">
+                        <i data-lucide="citrus"></i>
+                    </div>
+                    <span class="font-bold text-2xl tracking-tight text-slate-900">Citrus<span class="text-orange-500">burn</span></span>
+                </div>
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                    <a href="#how-it-works" class="hover:text-orange-500 transition-colors">How it Works</a>
+                    <a href="#benefits" class="hover:text-orange-500 transition-colors">Ingredients</a>
+                    <a href="#reviews" class="hover:text-orange-500 transition-colors">Reviews</a>
+                    <a href="#faq" class="hover:text-orange-500 transition-colors">FAQ</a>
+                </div>
+                <div>
+                    <a href="#pricing" class="bg-orange-500 hover:bg-orange-600 text-white px-6 py-3 rounded-full font-semibold transition-all shadow-md btn-glow text-sm">
+                        Order Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg py-16 md:py-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Hero Copy -->
+                <div class="max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-100 text-orange-700 text-sm font-semibold mb-6">
+                        <span class="flex h-2 w-2 rounded-full bg-orange-500"></span>
+                        New Scientific Breakthrough
+                    </div>
+                    <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                        Ignite Your Metabolism With <br>
+                        <span class="gradient-text">Nature's Power.</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-slate-600 mb-8 leading-relaxed">
+                        Citrusburn™ harnesses the clinical strength of pure citrus polyphenols and green tea extract to help you burn stubborn fat, boost all-day energy, and crush cravings naturally.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                        <a href="#pricing" class="bg-orange-500 hover:bg-orange-600 text-white text-center px-8 py-4 rounded-full font-bold text-lg transition-all shadow-lg hover:shadow-orange-500/30 flex items-center justify-center gap-2">
+                            Claim Your Supply <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </a>
+                        <div class="flex items-center justify-center gap-2 text-sm font-medium text-slate-500 px-4 py-2">
+                            <i data-lucide="shield-check" class="w-5 h-5 text-green-500"></i>
+                            60-Day Money Back Guarantee
+                        </div>
+                    </div>
+
+                    <!-- Trust Signals -->
+                    <div class="flex items-center gap-6 pt-6 border-t border-slate-200">
+                        <div class="flex -space-x-3">
+                            <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?img=1" alt="User">
+                            <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?img=2" alt="User">
+                            <img class="w-10 h-10 rounded-full border-2 border-white" src="https://i.pravatar.cc/100?img=3" alt="User">
+                            <div class="w-10 h-10 rounded-full border-2 border-white bg-slate-100 flex items-center justify-center text-xs font-bold text-slate-600">+10k</div>
+                        </div>
+                        <div>
+                            <div class="flex text-yellow-400">
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            </div>
+                            <div class="text-sm text-slate-600 font-medium">Over 10,000+ Happy Customers</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Image / Product Mockup -->
+                <div class="relative flex justify-center lg:justify-end mt-12 lg:mt-0">
+                    <!-- Decorative Elements -->
+                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] bg-orange-400/20 rounded-full blur-3xl"></div>
+                    <div class="absolute top-10 right-10 animate-bounce" style="animation-duration: 3s;">
+                        <div class="bg-white p-3 rounded-2xl shadow-xl flex items-center gap-3">
+                            <div class="bg-green-100 p-2 rounded-full"><i data-lucide="leaf" class="w-5 h-5 text-green-600"></i></div>
+                            <div>
+                                <p class="text-xs text-slate-500 font-medium">Ingredients</p>
+                                <p class="text-sm font-bold">100% Natural</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CSS Bottle Mockup -->
+                    <div class="pt-[60px]"> <!-- Space for cap -->
+                        <div class="bottle-mockup">
+                            <div class="bottle-cap"></div>
+                            <div class="bottle-label shadow-2xl">
+                                <div class="bg-orange-500 p-2 rounded-full text-white mb-3 z-10 shadow-lg">
+                                    <i data-lucide="flame" class="w-8 h-8"></i>
+                                </div>
+                                <h2 class="text-3xl font-black tracking-widest text-white z-10 uppercase">Citrus</h2>
+                                <h2 class="text-3xl font-black tracking-widest text-orange-400 z-10 uppercase mb-2">Burn</h2>
+                                <p class="text-[10px] text-slate-300 uppercase tracking-widest mb-4 z-10">Advanced Metabolic Formula</p>
+                                <div class="w-full border-t border-slate-600 my-2 z-10"></div>
+                                <p class="text-xs text-slate-300 z-10 mt-2 font-medium">Dietary Supplement</p>
+                                <p class="text-xs text-slate-400 z-10">60 Capsules</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Logos Section -->
+    <section class="py-10 border-b border-slate-200 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-sm font-semibold text-slate-400 uppercase tracking-wider mb-6">Backed By Science, Manufactured With Quality</p>
+            <div class="flex flex-wrap justify-center gap-8 md:gap-16 items-center opacity-60 grayscale">
+                <div class="flex items-center gap-2 font-bold text-xl"><i data-lucide="check-circle-2"></i> FDA Registered</div>
+                <div class="flex items-center gap-2 font-bold text-xl"><i data-lucide="leafy-green"></i> Non-GMO</div>
+                <div class="flex items-center gap-2 font-bold text-xl"><i data-lucide="test-tube"></i> GMP Certified</div>
+                <div class="flex items-center gap-2 font-bold text-xl"><i data-lucide="droplet"></i> Gluten Free</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="how-it-works" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Why Citrusburn is Different</h2>
+                <p class="text-lg text-slate-600">Unlike harsh chemical fat burners that cause jitters and crashes, Citrusburn uses a proprietary blend of naturally occurring bioflavonoids.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Benefit 1 -->
+                <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-xl transition-shadow duration-300 text-center">
+                    <div class="w-16 h-16 bg-orange-100 rounded-2xl flex items-center justify-center mx-auto mb-6 text-orange-500">
+                        <i data-lucide="flame" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Accelerate Metabolism</h3>
+                    <p class="text-slate-600">Sinetrol® citrus extracts have been clinically shown to increase resting metabolic rate, helping you burn more calories even at rest.</p>
+                </div>
+                <!-- Benefit 2 -->
+                <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-xl transition-shadow duration-300 text-center">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-2xl flex items-center justify-center mx-auto mb-6 text-yellow-600">
+                        <i data-lucide="zap" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Clean, Jitter-Free Energy</h3>
+                    <p class="text-slate-600">Natural caffeine from Green Tea Extract provides a smooth, sustained energy lift without the midday crash associated with synthetics.</p>
+                </div>
+                <!-- Benefit 3 -->
+                <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100 hover:shadow-xl transition-shadow duration-300 text-center">
+                    <div class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center mx-auto mb-6 text-green-600">
+                        <i data-lucide="shield" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Crush Daily Cravings</h3>
+                    <p class="text-slate-600">Chromium Picolinate helps stabilize blood sugar levels, significantly reducing those sudden urges for sugary snacks and empty carbs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof / Testimonials -->
+    <section id="reviews" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Real People. Real Results.</h2>
+                <div class="flex justify-center items-center gap-2">
+                    <div class="flex text-yellow-400">
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    </div>
+                    <span class="font-semibold text-lg">4.9/5 Average Rating</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-slate-800 p-8 rounded-2xl">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-300 italic mb-6">"I've tried dozens of supplements, but Citrusburn is the first one where I actually felt a clean energy boost without anxiety. Down 8 lbs in my first month and my cravings are gone!"</p>
+                    <div class="flex items-center gap-4">
+                        <img class="w-12 h-12 rounded-full" src="https://i.pravatar.cc/100?img=5" alt="Sarah M.">
+                        <div>
+                            <p class="font-bold">Sarah M.</p>
+                            <p class="text-sm text-green-400 flex items-center gap-1"><i data-lucide="check-circle-2" class="w-3 h-3"></i> Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="bg-slate-800 p-8 rounded-2xl">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-300 italic mb-6">"The afternoon slump used to kill my productivity. Taking this in the morning keeps me sharp all day. Plus, my jeans are definitely fitting looser than before."</p>
+                    <div class="flex items-center gap-4">
+                        <img class="w-12 h-12 rounded-full" src="https://i.pravatar.cc/100?img=11" alt="Marcus T.">
+                        <div>
+                            <p class="font-bold">Marcus T.</p>
+                            <p class="text-sm text-green-400 flex items-center gap-1"><i data-lucide="check-circle-2" class="w-3 h-3"></i> Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="bg-slate-800 p-8 rounded-2xl">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-slate-300 italic mb-6">"I was skeptical, but the research behind citrus polyphenols convinced me to try it. It's been 60 days and the results speak for themselves. Highly recommend."</p>
+                    <div class="flex items-center gap-4">
+                        <img class="w-12 h-12 rounded-full" src="https://i.pravatar.cc/100?img=9" alt="Jessica R.">
+                        <div>
+                            <p class="font-bold">Jessica R.</p>
+                            <p class="text-sm text-green-400 flex items-center gap-1"><i data-lucide="check-circle-2" class="w-3 h-3"></i> Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section (Conversion Focus) -->
+    <section id="pricing" class="py-24 bg-orange-50 relative">
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none opacity-40">
+            <!-- abstract background styling -->
+            <div class="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-orange-200 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-[-10%] right-[-10%] w-[500px] h-[500px] bg-yellow-200 rounded-full blur-3xl"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">Choose Your Package</h2>
+                <p class="text-xl text-slate-700">Secure your supply of Citrusburn today. 100% Guaranteed.</p>
+                <div class="mt-6 inline-flex items-center gap-2 bg-red-100 text-red-700 px-4 py-2 rounded-full font-bold text-sm animate-pulse">
+                    <i data-lucide="timer" class="w-4 h-4"></i> High Demand: Limited Stock Available
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto items-end">
+                
+                <!-- Package 1: Starter -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-lg text-center relative mt-8 md:mt-0">
+                    <h3 class="text-2xl font-bold mb-2">Starter Pack</h3>
+                    <p class="text-slate-500 mb-6">1 Month Supply</p>
+                    <div class="mb-2">
+                        <span class="text-5xl font-black">$59</span>
+                        <span class="text-slate-500">/bottle</span>
+                    </div>
+                    <p class="text-sm text-slate-400 line-through mb-6">Retail: $79.00</p>
+                    
+                    <ul class="text-left space-y-4 mb-8">
+                        <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-green-500 shrink-0"></i> <span>1 Bottle of Citrusburn</span></li>
+                        <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-green-500 shrink-0"></i> <span>60-Day Guarantee</span></li>
+                        <li class="flex items-start gap-3 text-slate-400"><i data-lucide="x" class="w-5 h-5 shrink-0"></i> <span>+ Small Shipping Fee</span></li>
+                    </ul>
+                    
+                    <button onclick="addToCart(1)" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-4 rounded-xl transition-colors">
+                        Add to Cart
+                    </button>
+                </div>
+
+                <!-- Package 2: Best Value (Highlighted) -->
+                <div class="bg-slate-900 rounded-3xl p-1 border-2 border-orange-500 shadow-2xl text-center relative transform md:-translate-y-4 z-10">
+                    <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-gradient-to-r from-orange-500 to-yellow-500 text-white font-bold py-1 px-6 rounded-full text-sm uppercase tracking-wide shadow-lg">
+                        Most Popular & Best Value
+                    </div>
+                    <div class="bg-white rounded-[22px] p-8 h-full flex flex-col">
+                        <h3 class="text-2xl font-bold mb-2">Ultimate Transformation</h3>
+                        <p class="text-slate-500 mb-6">6 Month Supply</p>
+                        <div class="mb-2">
+                            <span class="text-5xl font-black text-orange-600">$39</span>
+                            <span class="text-slate-500">/bottle</span>
+                        </div>
+                        <p class="text-sm text-slate-400 line-through mb-2">Retail: $474.00</p>
+                        <p class="text-sm font-bold text-green-600 mb-6">Total: $234 (Save $240)</p>
+                        
+                        <ul class="text-left space-y-4 mb-8 flex-grow">
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-green-500 shrink-0"></i> <span class="font-semibold">6 Bottles of Citrusburn</span></li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-green-500 shrink-0"></i> <span>2 Free Bonus E-Books</span></li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-green-500 shrink-0"></i> <span>60-Day Guarantee</span></li>
+                            <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-green-500 shrink-0"></i> <span class="font-bold text-orange-600">FREE Expedited Shipping</span></li>
+                        </ul>
+                        
+                        <button onclick="addToCart(6)" class="w-full bg-gradient-to-r from-orange-500 to-yellow-500 hover:from-orange-600 hover:to-yellow-600 text-white font-black text-lg py-5 rounded-xl transition-all shadow-lg hover:shadow-orange-500/40 btn-glow">
+                            Add to Cart - Save $240
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Package 3: Smart Pack -->
+                <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-lg text-center relative mt-8 md:mt-0">
+                    <h3 class="text-2xl font-bold mb-2">Smart Pack</h3>
+                    <p class="text-slate-500 mb-6">3 Month Supply</p>
+                    <div class="mb-2">
+                        <span class="text-5xl font-black">$49</span>
+                        <span class="text-slate-500">/bottle</span>
+                    </div>
+                    <p class="text-sm text-slate-400 line-through mb-2">Retail: $237.00</p>
+                    <p class="text-sm font-bold text-green-600 mb-6">Total: $147 (Save $90)</p>
+                    
+                    <ul class="text-left space-y-4 mb-8">
+                        <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-green-500 shrink-0"></i> <span>3 Bottles of Citrusburn</span></li>
+                        <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-green-500 shrink-0"></i> <span>1 Free Bonus E-Book</span></li>
+                        <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-green-500 shrink-0"></i> <span>60-Day Guarantee</span></li>
+                        <li class="flex items-start gap-3"><i data-lucide="check" class="w-5 h-5 text-green-500 shrink-0"></i> <span class="font-bold">FREE Shipping</span></li>
+                    </ul>
+                    
+                    <button onclick="addToCart(3)" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-4 rounded-xl transition-colors">
+                        Add to Cart
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Guarantee -->
+            <div class="max-w-3xl mx-auto mt-16 bg-white p-8 rounded-2xl shadow-sm border border-slate-200 flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
+                <div class="w-24 h-24 shrink-0 bg-green-50 rounded-full flex items-center justify-center">
+                    <i data-lucide="shield-check" class="w-12 h-12 text-green-600"></i>
+                </div>
+                <div>
+                    <h4 class="text-2xl font-bold mb-2">100% Iron-Clad 60-Day Guarantee</h4>
+                    <p class="text-slate-600">We are so confident in Citrusburn that we offer a 60-day empty bottle guarantee. If you don't see life-changing results, simply return the bottles (even if empty) for a full, no-questions-asked refund.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+            
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                    <button class="w-full px-6 py-5 text-left bg-slate-50 hover:bg-slate-100 flex justify-between items-center font-bold text-lg transition-colors focus:outline-none" onclick="toggleFaq('faq1')">
+                        Is Citrusburn safe?
+                        <i data-lucide="chevron-down" id="icon-faq1" class="transition-transform duration-300"></i>
+                    </button>
+                    <div id="faq1" class="faq-answer bg-white px-6 text-slate-600">
+                        <p class="py-4">Yes! Citrusburn is manufactured in the USA in an FDA-registered, GMP-certified facility. We use 100% natural, non-GMO ingredients. However, as with any dietary supplement, we recommend consulting with your physician before use, especially if you have a medical condition or take prescription medications.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                    <button class="w-full px-6 py-5 text-left bg-slate-50 hover:bg-slate-100 flex justify-between items-center font-bold text-lg transition-colors focus:outline-none" onclick="toggleFaq('faq2')">
+                        How should I take it?
+                        <i data-lucide="chevron-down" id="icon-faq2" class="transition-transform duration-300"></i>
+                    </button>
+                    <div id="faq2" class="faq-answer bg-white px-6 text-slate-600">
+                        <p class="py-4">For optimal results, take two (2) capsules of Citrusburn daily with a glass of water. We recommend taking it in the morning with breakfast to enjoy sustained energy throughout the day.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                    <button class="w-full px-6 py-5 text-left bg-slate-50 hover:bg-slate-100 flex justify-between items-center font-bold text-lg transition-colors focus:outline-none" onclick="toggleFaq('faq3')">
+                        How fast will I get my order?
+                        <i data-lucide="chevron-down" id="icon-faq3" class="transition-transform duration-300"></i>
+                    </button>
+                    <div id="faq3" class="faq-answer bg-white px-6 text-slate-600">
+                        <p class="py-4">Orders are processed within 24 hours. For domestic US orders, expect delivery in 3-5 business days. International orders typically take 10-14 business days depending on customs.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden">
+                    <button class="w-full px-6 py-5 text-left bg-slate-50 hover:bg-slate-100 flex justify-between items-center font-bold text-lg transition-colors focus:outline-none" onclick="toggleFaq('faq4')">
+                        Is this a one-time charge?
+                        <i data-lucide="chevron-down" id="icon-faq4" class="transition-transform duration-300"></i>
+                    </button>
+                    <div id="faq4" class="faq-answer bg-white px-6 text-slate-600">
+                        <p class="py-4">Absolutely. Your order today is a one-time payment with no auto-ship, subscriptions, or hidden charges whatsoever.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 text-sm text-center md:text-left">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center justify-center md:justify-start gap-2 mb-4 text-white">
+                        <i data-lucide="citrus" class="text-orange-500"></i>
+                        <span class="font-bold text-xl tracking-tight">Citrusburn</span>
+                    </div>
+                    <p class="mb-4">Nature's ultimate metabolic support formula.</p>
+                    <p>Contact: support@citrusburn.example.com</p>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-4">Quick Links</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-orange-500 transition">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition">Refund Policy</a></li>
+                        <li><a href="#" class="hover:text-orange-500 transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-white font-bold mb-4">Disclaimer</h5>
+                    <p class="text-xs leading-relaxed">*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. Results may vary from person to person.</p>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-xs">
+                &copy; <script>document.write(new Date().getFullYear())</script> Citrusburn™. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Modal for "Add to Cart" interactions -->
+    <div id="cartModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden flex items-center justify-center opacity-0 transition-opacity duration-300">
+        <div class="bg-white p-8 rounded-3xl max-w-sm w-full mx-4 transform scale-95 transition-transform duration-300" id="cartModalContent">
+            <div class="text-center">
+                <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i data-lucide="check" class="w-8 h-8 text-green-600"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-2">Checkout Ready!</h3>
+                <p class="text-slate-600 mb-6">You've selected the <span id="modalPackage" class="font-bold text-slate-900"></span> package.</p>
+                <div class="animate-pulse bg-orange-50 text-orange-600 text-sm font-bold py-2 px-4 rounded-lg mb-6">
+                    Redirecting to secure checkout...
+                </div>
+                <button onclick="closeCart()" class="text-slate-400 hover:text-slate-600 text-sm underline">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // FAQ Toggle Logic
+        function toggleFaq(id) {
+            const answer = document.getElementById(id);
+            const icon = document.getElementById('icon-' + id);
+            
+            // Close all other FAQs
+            document.querySelectorAll('.faq-answer').forEach(el => {
+                if(el.id !== id && el.classList.contains('open')) {
+                    el.classList.remove('open');
+                    document.getElementById('icon-' + el.id).style.transform = 'rotate(0deg)';
+                }
+            });
+
+            // Toggle current FAQ
+            if (answer.classList.contains('open')) {
+                answer.classList.remove('open');
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                answer.classList.add('open');
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+
+        // Add to Cart Simulation
+        const modal = document.getElementById('cartModal');
+        const modalContent = document.getElementById('cartModalContent');
+        const modalPackage = document.getElementById('modalPackage');
+
+        function addToCart(bottles) {
+            let pkgName = "";
+            if(bottles === 1) pkgName = "1 Bottle";
+            if(bottles === 3) pkgName = "3 Bottle";
+            if(bottles === 6) pkgName = "6 Bottle (Best Value)";
+
+            modalPackage.innerText = pkgName;
+            
+            modal.classList.remove('hidden');
+            // Small timeout to allow display:block to apply before animating opacity
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modalContent.classList.remove('scale-95');
+            }, 10);
+            
+            // Simulate redirect
+            setTimeout(() => {
+                closeCart();
+            }, 3000);
+        }
+
+        function closeCart() {
+            modal.classList.add('opacity-0');
+            modalContent.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+    </script>
+</body>
+</html>
